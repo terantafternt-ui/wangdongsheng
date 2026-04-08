@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Build results
+x64/
+Debug/
+Release/
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Logs
+*.log
